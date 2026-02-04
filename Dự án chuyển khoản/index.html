@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <title>Quick Crypto Swap</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <main class="card">
+    <header>
+      <p class="eyebrow">ChangeNOW API demo</p>
+      <h1>Đổi crypto trong vài bước</h1>
+    </header>
+
+    <section class="grid">
+      <label>
+        Từ coin
+        <input id="from" value="btc" />
+      </label>
+      <label>
+        Sang coin
+        <input id="to" value="eth" />
+      </label>
+      <label>
+        Số lượng gửi
+        <input id="amount" type="number" step="any" value="0.002" />
+      </label>
+      <label>
+        Địa chỉ nhận
+        <input id="payout" placeholder="0x..." />
+      </label>
+      <label>
+        API Key
+        <input id="apiKey" placeholder="x-changenow-api-key" />
+      </label>
+    </section>
+
+    <div class="actions">
+      <button id="btnQuote">Lấy báo giá</button>
+      <button id="btnSwap" class="ghost">Tạo giao dịch</button>
+    </div>
+
+    <section id="log" class="log"></section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
